@@ -1,4 +1,4 @@
-# odin-recipes
+# Recetas-Odin
 
 Este proyecto es para mostrar mis habilidades de html basico en el cual tendre que hacer una pagina sobre recetas.
 
